@@ -6,3 +6,27 @@ id = "DooRDMQhoBqVBnyajC69z"
 uri = "file://docs/production-design.md"
 type = "text"
 title = "AI Board Game Factory — Production Design Document"
+
+[[outputs]]
+id = "23ad-cCZ0r44GYST3HCZG"
+uri = "file://docs/PRODUCT.md"
+type = "text"
+title = "Product Document"
+
+[[outputs]]
+id = "n_33kxUluMhEknT9T6prD"
+uri = "file://docs/TECH_SPEC.md"
+type = "text"
+title = "Technical Specification"
+
+[[outputs]]
+id = "0A_aK7SZ-V55xnF72igZS"
+uri = "file://docs/ERD.md"
+type = "text"
+title = "Entity Relationship Diagram"
+
+[[outputs]]
+id = "PuISlRy0Zu0XJ1j-0Qhs8"
+uri = "file://docs/API_REFERENCE.md"
+type = "text"
+title = "API Reference"
